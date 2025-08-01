@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Html Intro</title>
+  </head>
+  <body>
+    <form
+      method="post"
+      action="mailto:rohn11shrma@gmail.com?subject=contact info"
+      enctype="text/plain"
+    >
+      <label for="fName">First Name : </label>
+      <input
+        id="fName"
+        name="first_name"
+        type="text"
+        placeholder="Enter first name..."
+      />
+
+      <br />
+
+      <label for="lName">Last Name : </label>
+      <input
+        id="lName"
+        name="last_name"
+        type="text"
+        placeholder="Enter last name..."
+      />
+      <br />
+
+      <label for="mail">Email Address : </label>
+      <input
+        type="email"
+        name="email_address"
+        id="mail"
+        required
+        placeholder="Enter email address"
+      />
+      <br />
+      <label for="pass"> Password : </label>
+      <input
+        type="password"
+        minlength="8"
+        name="account_password"
+        id="pass"
+        placeholder="Enter password"
+      />
+      <br />
+      <label for="mob"> Mobile : </label>
+      <input
+        type="tel"
+        name="mobile_number"
+        id="mob"
+        placeholder="Enter mobile number"
+      />
+      <br />
+      <label for="dob">Date of Birth : </label>
+      <input type="date" name="date_of_birth" id="dob" />
+
+      <br />
+
+      Gender :
+
+      <input type="radio" value="male" name="gender" id="m" />
+      <label for="m">Male</label>
+
+      <input type="radio" value="female" name="gender" id="f" />
+      <label for="f">Female</label>
+
+      <input type="radio" value="others" name="gender" id="o" />
+      <label for="o">Others</label>
+
+      <br />
+
+      Skills :
+      <input type="checkbox" name="skills" value="html" id="html" />
+      <label for="html">HTML</label>
+      <input type="checkbox" name="skills" value="css" id="css" />
+      <label for="css">CSS</label>
+      <input type="checkbox" name="skills" value="javascipt" id="js" />
+      <label for="js">JAVASCRIPT</label>
+
+      <label for="comm">Your Comments</label> <br />
+      <textarea
+        rows="10"
+        cols="30"
+        name="comments"
+        id="comm"
+        placeholder="Enter your comments"
+      ></textarea>
+
+      <br />
+
+      <button type="submit">SUBMIT</button>
+      <button type="reset">RESET</button>
+    </form>
+  </body>
+</html>
