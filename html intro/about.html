@@ -1,0 +1,58 @@
+<!-- This is the DOCTYPE declaration. It tells browsers this is an HTML5 document. 
+     It must be the very first line to ensure the browser interprets the code correctly. -->
+<!DOCTYPE html>
+
+<!-- The <html> tag is the root element of the page. It contains all other HTML elements.
+     The 'lang="en"' attribute specifies that the primary language of the page is English, 
+     which helps browsers and search engines understand the content. -->
+<html lang="en">
+  <!-- The <head> tag contains metadata (information about the page) that isn't displayed 
+       directly on the webpage but is used by browsers, search engines, or other tools. -->
+  <head>
+    <!-- The <meta charset="UTF-8"> tag defines the character encoding for the page. 
+         UTF-8 supports a wide range of characters, including special symbols and emojis, 
+         ensuring text displays correctly across different devices. -->
+    <meta charset="UTF-8" />
+
+    <!-- The <meta name="viewport"> tag makes the webpage responsive, meaning it adjusts 
+         to different screen sizes (like phones or tablets). 
+         'width=device-width' sets the page width to match the device's screen width, 
+         and 'initial-scale=1.0' sets the default zoom level to 100%. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- The <title> tag sets the title of the webpage, which appears in the browser's 
+         tab or title bar. It’s also used by search engines to understand the page's purpose. -->
+    <title>About Page</title>
+  </head>
+
+  <!-- The <body> tag contains all the visible content of the webpage, like text, images, 
+       and links that users see and interact with in the browser. -->
+  <body>
+    <!-- The <ul> tag creates an unordered list (a bullet-point list). 
+         It’s used here to create a navigation menu with links to other pages or sections. -->
+    <ul>
+      <!-- Each <li> tag represents a list item within the <ul>. 
+           Here, it contains a link (<a> tag) to another page or section. -->
+      <!-- The <a> tag creates a hyperlink. The 'href' attribute specifies the destination 
+           (where the link goes). Here, 'index.html' points to the homepage. -->
+      <li><a href="index.html">HOME</a></li>
+      <!-- This link points to 'about.html' (this page itself), allowing navigation to the 
+           About page. The text 'ABOUT' is what users see and click. -->
+      <li><a href="about.html">ABOUT</a></li>
+      <!-- This link points to a specific section (with id="fav_fruits") on 'index.html'. 
+           The '#' symbol is used to link to an ID within a page. -->
+      <li><a href="index.html#fav_fruits">FAV FRUITS</a></li>
+    </ul>
+
+    <!-- The <hr> tag creates a horizontal line (rule) across the page, often used to 
+         visually separate sections of content, like the menu from the main content. -->
+    <hr />
+
+    <!-- The <h1> tag defines a top-level heading, the most important heading on the page. 
+         It’s typically used for the main title of the page and is styled to be large and bold. -->
+    <h1>About Page</h1>
+    <!-- The <p> tag defines a paragraph of text. This is where you put regular text content 
+         that users read. Here, it’s a simple description of the page. -->
+    <p>This is an about page</p>
+  </body>
+</html>

@@ -1,17 +1,103 @@
+<!-- This is the DOCTYPE declaration. It tells browsers this is an HTML5 document.
+     It must be the first line to ensure proper rendering by the browser. -->
 <!DOCTYPE html>
+
+<!-- The <html> tag is the root element of the page, containing all other HTML elements.
+     The 'lang="en"' attribute sets the page's primary language to English, helping
+     browsers and search engines process the content correctly. -->
 <html lang="en">
+  <!-- The <head> tag holds metadata (information about the page) that isn’t displayed
+       directly but is used by browsers, search engines, or other tools. -->
   <head>
+    <!-- The <meta charset="UTF-8"> tag sets the character encoding to UTF-8, which
+         supports a wide range of characters (e.g., letters, symbols, emojis) to ensure
+         text displays correctly across devices. -->
     <meta charset="UTF-8" />
+
+    <!-- The <meta name="viewport"> tag makes the page responsive, adjusting to different
+         screen sizes (e.g., phones, tablets). 'width=device-width' matches the page width
+         to the device’s screen, and 'initial-scale=1.0' sets the default zoom to 100%. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- The <title> tag sets the page’s title, shown in the browser’s tab or title bar.
+         It’s also used by search engines to understand the page’s purpose. -->
     <title>Html Intro</title>
+
+    <!-- The <style> tag contains CSS (Cascading Style Sheets) code to style the webpage.
+         CSS controls the visual appearance, like colors, fonts, and layout. -->
+    <style>
+      <!--
+        The
+        "*"
+        selector
+        applies
+        the
+        style
+        to
+        all
+        elements
+        on
+        the
+        page.
+        "scroll-behavior: smooth"
+        makes
+        scrolling
+        smooth
+        when
+        clicking
+        links
+        that
+        jump
+        to
+        sections
+        within
+        the
+        same
+        page
+        (e.g., #fav_fruits).
+        --
+        > * {
+        scroll-behavior: smooth;
+      }
+    </style>
   </head>
+
+  <!-- The <body> tag contains all visible content, like text, forms, links, and lists,
+       that users see and interact with in the browser. -->
   <body>
+    <!-- The <ul> tag creates an unordered list (bullet-point list), used here for a
+         navigation menu with links to other pages or sections. -->
+    <ul>
+      <!-- Each <li> tag defines a list item. Here, it contains a link (<a> tag). -->
+      <!-- The <a> tag creates a hyperlink. 'href="index.html"' links to the homepage
+           (index.html). The text 'HOME' is what users see and click. -->
+      <li><a href="index.html">HOME</a></li>
+      <!-- This link points to 'about.html', navigating to the About page. -->
+      <li><a href="about.html">ABOUT</a></li>
+      <!-- This link uses '#fav_fruits' to jump to a section with id="fav_fruits" on
+           the same page. The '#' symbol targets an ID within the current page. -->
+      <li><a href="#fav_fruits">FAV FRUITS</a></li>
+    </ul>
+
+    <!-- The <hr> tag adds a horizontal line across the page, used to visually separate
+         sections, like the menu from the form below. -->
+    <hr />
+
+    <!-- The <form> tag creates a form for user input, like text fields or buttons.
+         'method="post"' specifies how data is sent (POST hides data in the request body).
+         'action="mailto:..."' sends form data via email when submitted.
+         'enctype="text/plain"' ensures the email contains plain text data. -->
     <form
       method="post"
       action="mailto:rohn11shrma@gmail.com?subject=contact info"
       enctype="text/plain"
     >
+      <!-- The <label> tag describes an input field, improving accessibility (e.g., for
+           screen readers). 'for="fName"' links the label to the input with id="fName". -->
       <label for="fName">First Name : </label>
+      <!-- The <input> tag creates a field for user input. 'type="text"' allows text entry.
+           'id="fName"' matches the label’s 'for' attribute. 'name="first_name"' is the
+           key for the data when submitted. 'placeholder' shows hint text in the field. -->
       <input
         id="fName"
         name="first_name"
@@ -19,8 +105,10 @@
         placeholder="Enter first name..."
       />
 
+      <!-- The <br> tag adds a line break, moving the next element to a new line. -->
       <br />
 
+      <!-- Similar to above, this is a label and input for the last name. -->
       <label for="lName">Last Name : </label>
       <input
         id="lName"
@@ -30,6 +118,8 @@
       />
       <br />
 
+      <!-- This input is for an email address. 'type="email"' ensures the input must be
+           a valid email format. 'required' makes the field mandatory before submission. -->
       <label for="mail">Email Address : </label>
       <input
         type="email"
@@ -39,6 +129,9 @@
         placeholder="Enter email address"
       />
       <br />
+
+      <!-- This input is for a password. 'type="password"' hides the text as dots for
+           security. 'minlength="8"' requires at least 8 characters. -->
       <label for="pass"> Password : </label>
       <input
         type="password"
@@ -48,6 +141,9 @@
         placeholder="Enter password"
       />
       <br />
+
+      <!-- This input is for a phone number. 'type="tel"' is for telephone numbers,
+           though it doesn’t enforce a specific format. -->
       <label for="mob"> Mobile : </label>
       <input
         type="tel"
@@ -56,13 +152,19 @@
         placeholder="Enter mobile number"
       />
       <br />
+
+      <!-- This input is for a date. 'type="date"' shows a date picker in modern browsers. -->
       <label for="dob">Date of Birth : </label>
       <input type="date" name="date_of_birth" id="dob" />
 
       <br />
 
+      <!-- Text 'Gender :' is plain text, followed by radio buttons for selecting one option. -->
       Gender :
 
+      <!-- The <input type="radio"> creates a radio button. 'name="gender"' groups buttons
+           so only one can be selected. 'value="male"' is the data sent if selected.
+           'id="m"' links to the label’s 'for' attribute. -->
       <input type="radio" value="male" name="gender" id="m" />
       <label for="m">Male</label>
 
@@ -74,7 +176,10 @@
 
       <br />
 
+      <!-- Text 'Skills :' introduces checkboxes, which allow multiple selections. -->
       Skills :
+      <!-- The <input type="checkbox"> creates a checkbox. 'name="skills"' groups them,
+           and 'value="html"' is the data sent if checked. 'id="html"' links to the label. -->
       <input type="checkbox" name="skills" value="html" id="html" />
       <label for="html">HTML</label>
       <input type="checkbox" name="skills" value="css" id="css" />
@@ -82,6 +187,8 @@
       <input type="checkbox" name="skills" value="javascipt" id="js" />
       <label for="js">JAVASCRIPT</label>
 
+      <!-- The <label> and <textarea> create a multi-line text input for comments.
+           'rows="10"' and 'cols="30"' set the size. 'placeholder' shows hint text. -->
       <label for="comm">Your Comments</label> <br />
       <textarea
         rows="10"
@@ -91,10 +198,41 @@
         placeholder="Enter your comments"
       ></textarea>
 
-      <br />
-
-      <button type="submit">SUBMIT</button>
-      <button type="reset">RESET</button>
+      <!-- The <button> tag creates a clickable button. By default, it submits the form
+           when clicked, sending the data to the 'action' specified in the <form> tag. -->
+      <button>SUBMIT</button>
     </form>
+
+    <!-- External links connect to resources outside the website. -->
+    <!-- This <a> tag links to Google’s website. 'href' specifies the URL. -->
+    <a href="https://www.google.com">Google</a>
+    <!-- This link initiates a phone call to the number in 'tel:'. -->
+    <a href="tel:+91987656776">CALL ME</a>
+    <!-- This link opens an email client with a pre-filled email. 'subject' and 'body'
+         are query parameters that set the email’s subject and content. -->
+    <a
+      href="mailto:rohn11shrma@gmail.com?subject=first email&body=this is a new email by lokesh"
+      >EMAIL</a
+    >
+
+    <!-- This link opens WhatsApp to send a message to the specified number.
+         The URL uses WhatsApp’s API to pre-fill the chat. -->
+    <a
+      href="https://api.whatsapp.com/send/?phone=%2B918766367815&text&type=phone_number&app_absent=0"
+      >WHATSAPP</a
+    >
+
+    <!-- Internal links point to other pages or sections within the website. -->
+    <!-- This link navigates to the 'about.html' page. -->
+    <a href="about.html">ABOUT</a>
+
+    <!-- This <ul> tag creates a list with id="fav_fruits", which can be linked to using
+         '#fav_fruits'. It contains a simple list of items (all 'Apple' here). -->
+    <ul id="fav_fruits">
+      <li>Apple</li>
+      <li>Apple</li>
+      <li>Apple</li>
+      <li>Apple</li>
+    </ul>
   </body>
 </html>
